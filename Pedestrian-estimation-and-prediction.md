@@ -1,0 +1,1 @@
+This chapter describes how the velocity of the pedestrians is estimated and how it is used for predicting the position of the pedestrians.
