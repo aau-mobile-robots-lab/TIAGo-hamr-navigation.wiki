@@ -1,0 +1,1 @@
+Welcome to the TIAGo-hamr-navigation wiki! This wiki describes the different theoretical aspects of the project including MPC with different optimizers,Kalman filters, potential field planning, ROS structures and custom messages etc. This wiki is made such that other users of the PAL Tiago robot can implement human aware navigation on the robot using this HAMR navigation package.
